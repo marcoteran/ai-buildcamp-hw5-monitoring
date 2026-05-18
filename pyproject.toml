@@ -1,0 +1,19 @@
+[project]
+name = "ai-buildcamp-hw5-monitoring"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.12"
+dependencies = [
+    "logfire>=4.33.0",
+    "pandas>=3.0.3",
+    "pydantic-ai>=1.97.0",
+    "python-dotenv>=1.2.2",
+    "questionary>=2.1.1",
+    "requests>=2.34.2",
+]
+
+[dependency-groups]
+dev = [
+    "jupyter>=1.1.1",
+]
